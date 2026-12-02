@@ -64,6 +64,7 @@ https://doi.org/10.5281/zenodo.24210811
 ## 六、许可
 
 原创正文、注释与作者自绘图版采用 [CC BY-NC-SA 4.0](LICENSE)：署名、非商业、相同方式共享；第三方图版、字体与其他素材不随本书授权，按原许可使用。
+- 代码许可：本仓 `tools/`、`scripts/`、`app/` 内的构建代码与脚本采用 [MIT 许可](LICENSE-CODE)；正文内容、注释、译文、图版仍依根级 [CC BY-NC-SA 4.0](LICENSE)。
 
 ## 英文稿
 分释十一篇写成十篇英文短论（末两篇合为收束篇），清单见 `data/en-posts.json`，首页有「英文 · 十篇」入口。canonical 指向 `book.html#分释篇N`。
